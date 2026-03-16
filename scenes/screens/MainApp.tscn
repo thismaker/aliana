@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://mainapp"]
+
+[ext_resource type="Script" path="res://scenes/screens/MainApp.gd" id="1_mainapp"]
+
+[node name="MainApp" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_mainapp")

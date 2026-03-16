@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://appcard"]
+
+[node name="AppCard" type="PanelContainer"]
+script = ExtResource("1_appcard")
+
+[ext_resource type="Script" path="res://scenes/components/AppCard.gd" id="1_appcard"]

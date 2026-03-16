@@ -1,0 +1,4 @@
+res://scenes/components/PlayerAvatar.gd
+res://scenes/screens/DashboardScreen.gd
+res://scenes/screens/PlayersScreen.gd
+res://scenes/screens/TeamDetailScreen.gd
